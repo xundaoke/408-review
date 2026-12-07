@@ -1,0 +1,36 @@
+本项目采用分模块双协议授权：
+
+1. 程序代码与可视化引擎（index.html、assets/、tests/）
+   适用 MIT License（详见下方全文）。
+
+2. 原创知识点梳理、速记总结与题解文案（data/ 中除历年真题原始题干与选项外的原创内容）
+   适用知识共享 署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）：
+   https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans
+   - 允许在署名、非商业性使用且以相同方式共享的前提下自由分享与改编。
+   - 禁止任何机构或个人将本项目的知识整理与解析打包用于商业培训或售卖。
+
+3. 历年 408 统考真题题干、选项与标准答案著作权归原命题及版权方所有，本项目仅作考研学习交流用途。
+
+================================================================================
+
+MIT License
+
+Copyright (c) 2026 xundaoke
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

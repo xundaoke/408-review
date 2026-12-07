@@ -1,0 +1,25 @@
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Local private/proprietary extensions & archives
+data/mock-*.js
+data/mock-img/
+src/exams.json
+*.pdf
+*.exe
+*.zip
+*.7z
+*.rar
+
+# Local workflow & private notes
+开发记录.md
+AGENTS.md
+CLAUDE.md
+下载资料*/
+第*轮协作/

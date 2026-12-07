@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>408 复习</title>
+<link rel="stylesheet" href="assets/app.css">
+<!-- 先定深浅色，避免数据文件加载期间闪一下白底 -->
+<script>try{document.documentElement.dataset.theme=JSON.parse(localStorage.getItem('r408:theme'))||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch(e){}</script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/"><b>408</b> 复习</a>
+  <nav class="modes">
+    <a href="#/learn" data-mode="learn">学习</a>
+    <a href="#/q" data-mode="q">真题</a>
+    <a href="#/drill" data-mode="drill">刷题</a>
+  </nav>
+  <span class="sp"></span>
+  <input id="search" placeholder="搜索（按 / ）">
+  <button class="iconbtn" data-act="theme" title="切换深浅色">◐</button>
+</header>
+<div class="wrap">
+  <aside class="nav" id="nav"></aside>
+  <main class="main" id="main"></main>
+</div>
+<div class="drawer" id="drawer" role="complementary" aria-label="快速查看" inert>
+  <div class="dgrip" id="dgrip" title="拖动调整宽度；双击恢复默认"></div>
+  <div class="dh"><button class="iconbtn" id="dback" data-act="dback" hidden></button><b>快速查看</b><span class="sp"></span><a id="dopen" href="#/">在主区打开 ↗</a><button class="iconbtn" data-act="close">关闭 Esc</button></div>
+  <div class="db" id="dbody" tabindex="-1"></div>
+</div>
+<script src="assets/core.js"></script>
+<script src="assets/drill.js"></script>
+<script src="data/drill-materials.js"></script>
+<script src="assets/drill-recent.js"></script>
+<script src="assets/drill-essay-years.js"></script>
+<script src="data/bank.js"></script>
+<script src="data/chapters.js"></script>
+<script src="assets/viz-cache.js"></script>
+<script src="assets/viz-co.js"></script>
+<script src="assets/viz-os.js"></script>
+<script src="assets/viz-cn.js"></script>
+<script src="assets/viz-ds.js"></script>
+<script src="data/co1.js"></script>
+<script src="data/co2.js"></script>
+<script src="data/co3.js"></script>
+<script src="data/co-cache.js"></script>
+<script src="data/co3-vm.js"></script>
+<script src="data/co4.js"></script>
+<script src="data/co5.js"></script>
+<script src="data/co6.js"></script>
+<script src="data/co7.js"></script>
+<script src="data/os1.js"></script>
+<script src="data/os2.js"></script>
+<script src="data/os3.js"></script>
+<script src="data/os4.js"></script>
+<script src="data/os5.js"></script>
+<script src="data/cn1.js"></script>
+<script src="data/cn2.js"></script>
+<script src="data/cn3.js"></script>
+<script src="data/cn4.js"></script>
+<script src="data/cn5.js"></script>
+<script src="data/cn6.js"></script>
+<script src="data/ds1.js"></script>
+<script src="data/ds2.js"></script>
+<script src="data/ds3.js"></script>
+<script src="data/ds4.js"></script>
+<script src="data/ds5.js"></script>
+<script src="data/ds6.js"></script>
+<script src="data/ds7.js"></script>
+<script src="data/ds8.js"></script>
+<script src="data/syllabus.js"></script>
+</body>
+</html>
